@@ -1,0 +1,15 @@
+{
+  "name": "最后一枚游戏币 · 像素无尽跑酷",
+  "short_name": "一枚游戏币",
+  "description": "像素风横版无尽跑酷：越跑越快，打退怪物「空白」，和好友比谁跑得更远。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05060c",
+  "theme_color": "#05060c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
