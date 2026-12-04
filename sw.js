@@ -2,7 +2,7 @@
 // - Files under /assets/ have a content hash in their name, so they never change: serve them from the
 //   phone's cache straight away (no network wait on a slow connection).
 // - The page itself: try the network for up to 2.5 s (to pick up updates), otherwise use the cached copy.
-const CACHE = 'zhouyou-runner-v2';
+const CACHE = 'zhouyou-runner-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png'];
 
 self.addEventListener('install', e => {
